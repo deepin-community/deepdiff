@@ -10,7 +10,6 @@ Depends:
  python3-pydantic,
  python3-pytest,
  python3-pytest-benchmark,
- python3-toml,
  python3-tomli-w,
  python3-yaml,
  @,
